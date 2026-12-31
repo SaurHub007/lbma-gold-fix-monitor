@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T19:47:00Z",
+ "updated_at": "2026-12-31T00:44:05Z",
  "data_from": "2026-08-31",
  "data_to": "2026-12-30T11:54Z",
  "bars": 22934,
@@ -7,8 +7,8 @@
  "official_fixes_used": 0,
  "basis_fut_minus_spot": 14.78,
  "last_spot_snapshot": {
-  "ts": "2026-12-30T19:46:59Z",
-  "spot": 3527.149902
+  "ts": "2026-12-31T00:44:04Z",
+  "spot": 3523.26001
  },
  "latest_fix": {
   "AM": {
